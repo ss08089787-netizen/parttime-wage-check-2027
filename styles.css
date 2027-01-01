@@ -565,12 +565,12 @@ html[data-theme="dark"] .btn-primary { color: #04201c; }
 .crosslink h2 { margin: 0 0 4px; font-size: 16.5px; font-weight: 800; letter-spacing: -.02em; line-height: 1.35; }
 .crosslink p { margin: 0; font-size: 13px; color: var(--text-2); line-height: 1.55; }
 .crosslink .btn { width: 100%; flex: none; padding: 12px 14px; font-size: 13.5px; }
-.crosslink-grid.cols-7 { grid-template-columns: 1fr; }
+.crosslink-grid.cols-8 { grid-template-columns: 1fr; }
 @media (min-width: 720px) {
-  .crosslink-grid.cols-7 { grid-template-columns: 1fr 1fr; }
+  .crosslink-grid.cols-8 { grid-template-columns: 1fr 1fr; }
 }
 @media (min-width: 1000px) {
-  .crosslink-grid.cols-7 { grid-template-columns: repeat(4, 1fr); }
+  .crosslink-grid.cols-8 { grid-template-columns: repeat(4, 1fr); }
 }
 
 /* ---------- Guide ---------- */
