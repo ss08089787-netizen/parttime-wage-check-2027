@@ -1,9 +1,9 @@
 # 2027 주휴수당·알바 급여 10초 계산기
 
 무료 정적 웹앱 (순수 HTML/CSS/JS, 빌드 도구·외부 API·서버·개인정보 수집 없음). **무인 수익창고 8호**.
-**상태: 로컬 제작·검증 완료 — 배포 전 (GitHub 저장소 생성·푸시·Pages 활성화는 다음 단계)**
+**상태: 라이브 배포 완료 — GitHub Pages(`main` / `/ (root)`)**
 
-- 예정 라이브 주소: `https://ss08089787-netizen.github.io/parttime-wage-check-2027/` (canonical·OG·sitemap 모두 이 주소 기준)
+- 라이브 주소: `https://ss08089787-netizen.github.io/parttime-wage-check-2027/` (canonical·OG·sitemap 모두 이 주소 기준)
 - 테마: **에메랄드 틸(`#0f766e`) + 코랄(`#c2410c`)** — 1호 블루, 2호 틸, 3호 바이올렛, 4호 오렌지, 5호 와인 로즈, 6호 포레스트 그린, 7호 오션 인디고와 구분. 라이트/다크 모드 지원.
 - 자매 계산기(상호 링크 7개 카드 그리드, `cols-7`):
   - 1호 `https://ss08089787-netizen.github.io/vat-check-2027/` — 2027 간이과세자 부가세 10초 계산기
@@ -13,7 +13,7 @@
   - 5호 `https://ss08089787-netizen.github.io/yearend-tax-check-2027/` — 2027 연말정산 카드·월세 공제 10초 계산기
   - 6호 `https://ss08089787-netizen.github.io/loan-dsr-check-2027/` — 2027 대출 이자·스트레스 DSR 10초 계산기
   - 7호 `https://ss08089787-netizen.github.io/youth-savings-check-2027/` — 2027 청년도약계좌·청년미래적금 만기 수령액 10초 계산기
-  - 1~7호 페이지에 8호 역링크 카드를 추가하는 일은 배포 단계에서 함께 처리한다(아직 미실행).
+  - 1~7호 페이지에도 8호 역링크 카드 추가·배포 완료 → **8×7 상호 링크 클러스터** 완성.
 
 ## 만든 것
 
@@ -126,8 +126,7 @@
 | `favicon.svg`, `apple-touch-icon.png` | 아이콘 |
 | `sitemap.xml`, `robots.txt`, `.nojekyll` | SEO·GitHub Pages |
 
-## 남은 배포 단계 (다음 단계 — 이번 작업에서 미실행)
-1. `@ss08089787-netizen/parttime-wage-check-2027` **public** 저장소 생성 → 이 폴더 내용 푸시(`main`).
-2. Settings → Pages `main` / `/ (root)` 활성화 → `https://ss08089787-netizen.github.io/parttime-wage-check-2027/` 및 자산 200 OK 확인.
-3. 기존 1~7호 페이지 하단 자매 계산기 섹션에 8호 카드 추가·푸시(1~7호 각 페이지의 그리드에 8호 카드 1개 추가, `cols-7` 규칙 적용) → 8×7 상호 링크 클러스터 완성.
-4. 배포 후 라이브 URL에서 `?ref=` UTM·CTA 링크 최종 확인.
+## 배포 기록 (2027-01-01)
+1. `@ss08089787-netizen/parttime-wage-check-2027` **public** 저장소 생성(GitHub 웹 UI `github.com/new`) → 이 폴더 내용 푸시(`main`).
+2. Settings → Pages `main` / `/ (root)` 활성화(`status=built`, `https_enforced=true`) → `https://ss08089787-netizen.github.io/parttime-wage-check-2027/` 및 모든 자산 200 OK 확인.
+3. 기존 1~7호 페이지 하단 자매 계산기 섹션에 8호 카드 추가·푸시(`cols-6` → `cols-7`, `cols-7` 규칙 추가: 모바일 1열 · 720px 2열 · 1000px 4열) — **8×7 상호 링크 클러스터 완성**. 전 8개 페이지 라이브 200 OK 확인.
